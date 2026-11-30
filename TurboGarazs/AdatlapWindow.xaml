@@ -1,0 +1,15 @@
+<Window x:Class="TurboGarazs.AdatlapWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Jármű adatlap" Width="460" Height="405"
+        Background="#F1F5F9" WindowStartupLocation="CenterOwner">
+    <Grid Margin="24">
+        <!-- 4. feladat: készíts szép adatlapot egyszerű elemekből!
+             Segítség: Border, StackPanel, TextBlock, Button.
+             Kellenek: NevText, TipusText, SebessegText, AllapotText, PontText.
+             A bezáró gomb Click="Bezar_Click" legyen. -->
+        <TextBlock Text="TODO: itt kell megtervezned az adatlapot!"
+                   FontSize="19" Foreground="#334155"
+                   TextWrapping="Wrap"/>
+    </Grid>
+</Window>

@@ -1,0 +1,14 @@
+<Window x:Class="TurboGarazs.MuhelyWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Szerelőműhely" Width="460" Height="405"
+        Background="#F1F5F9" WindowStartupLocation="CenterOwner">
+    <Grid Margin="24">
+        <!-- 5. feladat: készíts műhely-felületet egyszerű elemekből!
+             Legyen: NevText, AllapotText, javító- és mégse-gomb.
+             Kattintás: Click="Javit_Click" és Click="Megse_Click". -->
+        <TextBlock Text="TODO: itt kell megtervezned a műhelyt!"
+                   FontSize="19" Foreground="#334155"
+                   TextWrapping="Wrap"/>
+    </Grid>
+</Window>
